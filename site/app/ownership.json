@@ -11,33 +11,5 @@
   "privacy_policy": "https://knockquest.app/privacy-policy.html",
   "account_deletion_request": "https://knockquest.app/delete-account.html",
   "deployment_repository": "https://github.com/KnockQuestapp/KnockQuest",
-  "provenance_note": "The artifact SHA-256 values generated with this record help identify exact published files. This record is an attribution claim and integrity aid, not a signed certificate, legal ownership determination, or royalty agreement.",
-  "generated_at_utc": "2026-11-02T13:02:42+00:00",
-  "source_commit": "3fd59b3b6a1bf715cc9a0fd4ba4bd1485bfa98ca",
-  "artifacts": {
-    "index.html": {
-      "sha256": "15085b014abcb753887bf2054ecb3cc4022507c2135fe9bc84b0922e33ad4618",
-      "bytes": 10670
-    },
-    "privacy-policy.html": {
-      "sha256": "aa4363493557c226c95a750ac7a9268558111ac82425d456068c313617847a23",
-      "bytes": 8437
-    },
-    "delete-account.html": {
-      "sha256": "b99135f80eb8bb9062d2877901e7e86861c5b7a27bd827805d548b22b16240db",
-      "bytes": 3151
-    },
-    "app/index.html": {
-      "sha256": "94807e77d53f87a2221ba5605c65653c0f43ee7c3de7146f5ce088874541d4df",
-      "bytes": 3457
-    },
-    "app/main.dart.js": {
-      "sha256": "83830d39b2d5e65b1ad976a11634d82d20b66dcda379e800dd4b6856bc13589b",
-      "bytes": 4240502
-    },
-    "downloads/KnockQuest-production.apk": {
-      "sha256": "1b12c8d00a94efa2cd1e67da5bbafda9128bd1e3c101d4d8094d52f09f552e83",
-      "bytes": 51661121
-    }
-  }
+  "provenance_note": "The artifact SHA-256 values generated with this record help identify exact published files. This record is an attribution claim and integrity aid, not a signed certificate, legal ownership determination, or royalty agreement."
 }
