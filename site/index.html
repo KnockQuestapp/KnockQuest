@@ -74,7 +74,7 @@
   </header>
   <main id="top">
     <div class="hero wrap">
-      <div><div class="eyebrow">Field work, kept in motion</div><h1>Own your area. Every door is an Opportunity</h1><p>Plan a neighborhood, log every door, and keep leads and follow-ups together in one practical canvassing workspace.</p><div class="actions"><a class="button" href="/app/">Open KnockQuest</a><a class="button secondary" href="/downloads/KnockQuest-production.apk">Download Android app</a></div></div>
+      <div><div class="eyebrow">Field work, kept in motion</div><h1>Own your area. Every door is an Opportunity</h1><p>Plan a neighborhood, log every door, and keep leads and follow-ups together in one practical canvassing workspace.</p><div class="actions"><a class="button" href="/app/">Open KnockQuest</a><a class="button secondary" id="download-app" href="/downloads/KnockQuest-production.apk">Download app</a></div></div>
       <div class="visual" aria-label="Illustration of mapped properties and a door record"><div class="map"><i class="pin p1"></i><i class="pin p2"></i><i class="pin p3"></i><div class="map-card"><strong>Property visit</strong><span>Address, outcome, notes, and next follow-up - together.</span></div></div></div>
     </div>
     <section id="features"><div class="wrap"><div class="section-title"><div class="eyebrow">Made for the field</div><h2>Your canvassing workflow in one place</h2><p>Move from a property pin to a logged visit and a clear next step without losing your neighborhood context.</p></div><div class="grid">
@@ -89,5 +89,14 @@
     <div class="wrap"><div class="cta"><div><div class="eyebrow">Ready for your next route?</div><h2>Bring your field workflow together.</h2><p>Open KnockQuest to map, log, and follow up from one workspace.</p></div><a class="button" href="/app/">Open KnockQuest</a></div></div>
   </main>
   <footer class="wrap"><span>Copyright 2026 KnockQuest. All rights reserved.</span><span><a href="privacy-policy.html">Privacy Policy</a> | <a href="delete-account.html">Request account deletion</a> | <a href="/app/">Open app</a> | <a href="mailto:knockquest@gmail.com">Contact</a></span></footer>
+  <script>
+    // iPhone and iPad cannot install an APK, so explain Home Screen instead.
+    if (/iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) {
+      document.getElementById('download-app').addEventListener('click', function (event) {
+        event.preventDefault();
+        alert('To add KnockQuest to your Home Screen:\n1. In Safari, tap "Open KnockQuest".\n2. Tap the Share button.\n3. Choose "Add to Home Screen", then tap Add.');
+      });
+    }
+  </script>
 </body>
 </html>
